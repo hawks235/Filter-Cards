@@ -31,7 +31,8 @@
 /* Style the currently selected button.
    This class is added and removed with jQuery. */
 .filter-btn.active {
-  
+  background-color: #33ac25;
+  color: white;
 }
 
 
@@ -48,12 +49,12 @@
    can fit in each row without needing media queries. */
 .card-grid {
   display: grid;
-  grid-template-columns: ;
+  grid-template-columns: repeat(auto-fit, minmax (240px, 1fr));
   gap: 1.5rem;
   background-color: white;
   padding: 1rem;
   border-radius: 18px;
-  border: 2px solid silver;
+  border: 2px solid rgb(19, 123, 74);
 }
 
 
@@ -83,7 +84,7 @@
   margin-bottom: 0.5rem;
   font-size: 0.9rem;
   font-weight: bold;
-  color: #805ad5;
+  color: #50ad3b;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
